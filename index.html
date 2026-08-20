@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>Sistema de Produção - Indústria de Castanhas</title>
+    
+    <!-- CSS oficial do projeto -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Ícone (opcional) -->
+    <!-- <link rel="icon" href="favicon.ico"> -->
+</head>
+<body>
+    <!-- Cabeçalho com identidade visual -->
+    <header>
+        <div class="logo">
+            <h1>Castanhas <span>Indústria</span></h1>
+            <p class="subtitle">Sistema de Gestão de Produção</p>
+        </div>
+    </header>
+
+    <!-- Navegação por abas – os botões serão gerenciados pelo JavaScript (abas.js) -->
+    <nav class="tab-nav" id="tabNav">
+        <button class="tab-btn active" data-tab="quebra">Quebra Mecânica</button>
+        <button class="tab-btn" data-tab="desidratacao">Desidratação</button>
+        <button class="tab-btn" data-tab="selecao">Seleção Pós Forno</button>
+    </nav>
+
+    <!-- Container onde os formulários serão renderizados dinamicamente -->
+    <main id="formContainer">
+        <!-- Cada formulário será injetado aqui via JavaScript -->
+    </main>
+
+    <!-- Rodapé com informações (opcional) -->
+    <footer>
+        <p>&copy; 2026 - Sistema em desenvolvimento</p>
+    </footer>
+
+    <!-- ==================================================== -->
+    <!-- SCRIPTS – carregados como módulos ES6                -->
+    <!-- ==================================================== -->
+    
+    <!--
+        main.js: orquestrador principal.
+        Ele importa os módulos de cada formulário e as funções de abas,
+        inicializa a navegação e renderiza o formulário ativo.
+    -->
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
